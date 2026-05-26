@@ -27,3 +27,16 @@ function App()
 }
 
 export default App;
+
+/*
+//TAILWIND TESTING
+function App() {
+  return (
+    <div className="bg-black h-screen text-white text-5xl flex items-center justify-center">
+      Tailwind Works
+    </div>
+  );
+}
+
+export default App;
+*/

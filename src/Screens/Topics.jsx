@@ -1,4 +1,4 @@
-import { useNavigate } from "react-router-dom";
+/*import { useNavigate } from "react-router-dom";
 
 function Topics()
 {
@@ -17,6 +17,61 @@ function Topics()
             <button onClick={()=> selectTopic("Animals")}>Animals</button>
         </div>
     );
+}
+
+export default Topics;
+*/
+import Layout from "../components/Layout";
+import Title from "../components/Title";
+import TopicCard from "../components/TopicCard";
+
+import foodi from "../assets/images/foodi.png";
+import moviei from "../assets/images/moviei.png";
+import cityi from "../assets/images/cityi.png";
+import animali from "../assets/images/animali.png";
+
+function Topics() {
+
+  return (
+
+    <Layout>
+
+      <Title text="Choose Your Topic" />
+
+      <div
+        className="
+        grid
+        grid-cols-2
+        gap-6
+        "
+      >
+
+        <TopicCard
+          title="Food"
+          image={foodi}
+        />
+
+        <TopicCard
+          title="Movies"
+          image={moviei}
+        />
+
+        <TopicCard
+          title="Cities"
+          image={cityi}
+        />
+
+        <TopicCard
+          title="Animals"
+          image={animali}
+        />
+
+      </div>
+
+    </Layout>
+
+  );
+
 }
 
 export default Topics;
