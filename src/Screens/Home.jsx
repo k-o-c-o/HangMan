@@ -11,7 +11,7 @@ function Home()
     return(
         <div>
             <h1>HangMan</h1>
-            <button onClick={()=> navigate("/topics")}>
+            <button onClick={()=> navigate("/Rules")}>
                 Start
             </button>
         </div>

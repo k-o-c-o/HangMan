@@ -1,4 +1,4 @@
-/*import { useNavigate } from "react-router-dom";
+/*
 
 function Topics()
 {
@@ -21,6 +21,7 @@ function Topics()
 
 export default Topics;
 */
+import { useNavigate } from "react-router-dom";
 import Layout from "../components/Layout";
 import Title from "../components/Title";
 import TopicCard from "../components/TopicCard";
@@ -31,6 +32,13 @@ import cityi from "../assets/images/cityi.png";
 import animali from "../assets/images/animali.png";
 
 function Topics() {
+
+    const navigate = useNavigate();
+    const selectTopic = (topic)=>{
+        localStorage.setItem("topic",topic);//stores chosen topic in browser storage to rememebr tpic when user goes to rules page
+        navigate("/Game");
+    };
+    //grid layout for topics with 2 columns
 
   return (
 
@@ -49,21 +57,25 @@ function Topics() {
         <TopicCard
           title="Food"
           image={foodi}
+          onClick={()=>selectTopic("Food")}
         />
 
         <TopicCard
           title="Movies"
           image={moviei}
+          onClick={()=>selectTopic("Movies")}
         />
 
         <TopicCard
           title="Cities"
           image={cityi}
+          onClick={()=>selectTopic("Cities")}
         />
 
         <TopicCard
           title="Animals"
           image={animali}
+          onClick={()=>selectTopic("Animals")}
         />
 
       </div>

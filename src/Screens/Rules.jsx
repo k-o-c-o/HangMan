@@ -15,7 +15,7 @@ function Rules()
                 Vowels are represented by crosses underneath the dashes.
             </p>
 
-            <button onClick = {()=>navigate("/Game")}>Continue</button>
+            <button onClick = {()=>navigate("/Topics")}>Continue</button>
         </div>
     );
 }
