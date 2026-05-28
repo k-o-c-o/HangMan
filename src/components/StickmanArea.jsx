@@ -1,3 +1,6 @@
+//flex-1 grows to fill available space
+//items-end means aligned to bottom
+//
 function StickmanArea() {
 
   return (
